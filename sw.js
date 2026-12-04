@@ -1,5 +1,5 @@
 "use strict";
-const LAGER = "side-255ec159";
+const LAGER = "side-3eec859f";
 const FORHAND = ["./","./artikler/hva-er-seksjonsfelling/","./icon.svg","./kontakt/","./manifest.webmanifest","./melding/","./melding/sendt/","./pwa.js","./style.css","./tomterydding/","./trefelling-baerum/","./trefelling-oslo/","./trefelling/"];
 
 self.addEventListener("install", (e) => {
