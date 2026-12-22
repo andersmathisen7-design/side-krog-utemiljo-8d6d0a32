@@ -61,7 +61,7 @@ main > section.melding, main > section.bestill { box-sizing: border-box; max-wid
 .nf-skjema .nf-bildefeil { margin: 0.25rem 0 0; color: #b00020; font-size: 0.875rem; }
 .nf-skjema .nf-bildefeil:empty { display: none; }
 
-main > article.artikkel, main > section.artikler, main > p.se-ogsa { box-sizing: border-box; max-width: 46rem; margin: 0 auto; padding: 2.5rem 1.25rem; }
+main > article.artikkel, main > section.artikler, main > p.se-ogsa, main > section.feil { box-sizing: border-box; max-width: 46rem; margin: 0 auto; padding: 2.5rem 1.25rem; }
 main > article.artikkel h1 { margin: 0 0 1.25rem; }
 main > article.artikkel .nf-toppbilde { margin: 0 0 1.5rem; }
 main > article.artikkel .nf-toppbilde img { display: block; width: 100%; max-width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 8px; }
