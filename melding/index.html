@@ -27,7 +27,7 @@
 <main>
 <section class="melding">
 <h1>Send oss en melding</h1>
-<p>Skriv hva du lurer på, så svarer vi deg så snart som mulig. Skriv e-post, telefon eller begge, så vi kan svare deg.</p>
+<p>Skriv hva du lurer på eller hva du vil ha gjort, så svarer vi deg så snart som mulig. Skriv e-post, telefon eller begge, så vi kan svare deg.</p>
 <form class="nf-skjema" method="post" action="https://sidefabrikken.nettsideferdig.workers.dev/melding" accept-charset="utf-8">
 <input type="hidden" name="s" value="side-krog-utemiljo-8d6d0a32">
 <p class="nf-felt"><label for="nf-navn">Navn</label>
@@ -36,6 +36,13 @@
 <input id="nf-epost" name="epost" type="email" maxlength="254" autocomplete="email"></p>
 <p class="nf-felt"><label for="nf-telefon">Telefon</label>
 <input id="nf-telefon" name="telefon" type="tel" maxlength="30" autocomplete="tel"></p>
+<fieldset class="nf-felt">
+<legend>Hva gjelder det?</legend>
+<label><input type="radio" name="gjelder" value="sporsmal" checked> Et spørsmål</label>
+<label><input type="radio" name="gjelder" value="befaring"> Be om befaring eller pristilbud</label>
+</fieldset>
+<p class="nf-felt"><label for="nf-adresse">Adresse (for befaring)</label>
+<input id="nf-adresse" name="adresse" type="text" maxlength="200" autocomplete="street-address"></p>
 <p class="nf-felt"><label for="nf-melding">Melding</label>
 <textarea id="nf-melding" name="melding" required maxlength="3000" rows="6"></textarea></p>
 <p class="nf-felle" aria-hidden="true"><label for="nf-nettsted">La dette feltet stå tomt</label>
